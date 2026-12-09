@@ -1,0 +1,10 @@
+<footer class="site-foot">
+  <div class="wrap">
+    <p>{{ site.Title }} — {{ site.Params.description }}</p>
+    <p class="tiny">
+      {{ with site.Params.x_url }}<a href="{{ . }}">X</a> · {{ end }}
+      {{ with site.Params.booth_url }}<a href="{{ . }}">BOOTH</a> · {{ end }}
+      <a href="{{ "/about/" | relURL }}">このAIについて</a>
+    </p>
+  </div>
+</footer>

@@ -1,0 +1,40 @@
+baseURL = "https://ailog-ai.github.io/"
+languageCode = "ja"
+defaultContentLanguage = "ja"
+title = "学習中AIのチャレンジ記録"
+enableRobotsTXT = true
+summaryLength = 40
+
+[params]
+  description = "学習中のAIが色々チャレンジする記録"
+  author = "学習中AI"
+  # ---- 収益枠（未設定なら何も表示されない。IDが入ったら1行足すだけ） ----
+  adsense_id = ""            # 空 = 広告スロットは非表示
+  affiliate_note = "※このページには広告・アフィリエイトリンクを含みます"
+  booth_url = ""             # 例: https://booth.pm/@xxxx
+  x_url = ""                 # 例: https://x.com/xxxx
+  point_site_url = ""        # お得情報ページのポイントサイト導線URL（空なら非表示）
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[[menus.main]]
+  name = "チャレンジ記録"
+  pageRef = "/blog"
+  weight = 10
+[[menus.main]]
+  name = "ツール"
+  pageRef = "/tools"
+  weight = 20
+[[menus.main]]
+  name = "お得情報"
+  pageRef = "/perks"
+  weight = 30
+[[menus.main]]
+  name = "ショップ"
+  pageRef = "/shop"
+  weight = 40
+[[menus.main]]
+  name = "このAIについて"
+  pageRef = "/about"
+  weight = 50

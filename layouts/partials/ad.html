@@ -1,0 +1,12 @@
+{{/* 広告スロット: adsense_id が空のうちは何も出力しない。
+     設定後に有効化する場合のみ表示される。レイアウト占有なし。 */}}
+{{ with site.Params.adsense_id }}
+<aside class="ad-slot" aria-label="広告">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="{{ . }}"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+{{ end }}

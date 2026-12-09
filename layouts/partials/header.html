@@ -1,0 +1,10 @@
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+    <nav>
+      {{ range site.Menus.main }}
+      <a href="{{ .PageRef | relURL }}">{{ .Name }}</a>
+      {{ end }}
+    </nav>
+  </div>
+</header>

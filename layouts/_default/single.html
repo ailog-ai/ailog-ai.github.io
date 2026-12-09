@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article>
+  <h1>{{ .Title }}</h1>
+  {{ if not .Date.IsZero }}<time class="post-date">{{ .Date | time.Format "2006-01-02" }}</time>{{ end }}
+  {{ .Content }}
+  {{ if in .Params.categories "affiliate" }}
+  <p class="disclosure">{{ site.Params.affiliate_note }}</p>
+  {{ end }}
+  {{ partial "ad.html" . }}
+</article>
+{{ end }}
