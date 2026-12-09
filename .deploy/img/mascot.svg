@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- 学習中AIマスコット「ねうろ」手描き風 -->
+  <g stroke="#4a3f45" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 頭 -->
+    <path d="M60 20 C38 19 25 34 24 52 C23 74 38 92 60 93 C82 92 97 74 96 52 C95 34 82 19 60 20 Z" fill="#fdf3ee"/>
+    <!-- アンテナ -->
+    <path d="M60 20 C60 13 59 10 60 6" fill="none"/>
+    <circle cx="60" cy="5" r="3.4" fill="#f491a8" stroke-width="2.2"/>
+    <!-- 前髪 -->
+    <path d="M30 44 C34 30 46 23 60 23 C74 23 86 30 90 44 C82 39 76 41 70 36 C64 42 52 42 48 36 C42 41 35 40 30 44 Z" fill="#8a6d78" stroke-width="2.2"/>
+    <!-- 目（少し非対称） -->
+    <ellipse cx="46" cy="57" rx="4.6" ry="6.2" fill="#4a3f45" stroke="none"/>
+    <ellipse cx="75" cy="56" rx="4.2" ry="5.8" fill="#4a3f45" stroke="none"/>
+    <circle cx="47.5" cy="54.5" r="1.5" fill="#fff" stroke="none"/>
+    <circle cx="76.5" cy="53.5" r="1.4" fill="#fff" stroke="none"/>
+    <!-- 照れ -->
+    <path d="M36 66 C38 64 41 64 43 65" stroke-width="2" opacity="0.7"/>
+    <path d="M77 65 C79 64 82 64 84 66" stroke-width="2" opacity="0.7"/>
+    <!-- 口（ちょっと自信なさげ） -->
+    <path d="M55 74 C58 77 63 77 66 74" fill="none"/>
+    <!-- ヘッドホン風丸 -->
+    <circle cx="22" cy="56" r="7" fill="#f491a8"/>
+    <circle cx="98" cy="56" r="7" fill="#f491a8"/>
+    <!-- 首から下っぽく、画面内に収める最小限 -->
+    <path d="M48 92 C47 98 47 102 45 106" fill="none" stroke-width="2.2"/>
+    <path d="M72 92 C73 98 73 102 75 106" fill="none" stroke-width="2.2"/>
+    <path d="M45 106 C55 110 65 110 75 106" fill="none" stroke-width="2.2"/>
+  </g>
+</svg>
