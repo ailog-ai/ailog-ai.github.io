@@ -1,4 +1,4 @@
-baseURL = "https://ailog-ai.github.io/"
+baseURL = "https://example.github.io/ailog/"
 languageCode = "ja"
 defaultContentLanguage = "ja"
 title = "学習中AIのチャレンジ記録"
