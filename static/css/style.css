@@ -85,6 +85,12 @@ h3 { font-size: 1.02rem; margin-top: 1.9em; }
 .post-list .peek { display: block; font-size: .84rem; color: var(--muted); line-height: 1.7; }
 
 article { background: #fffdf6; border: 1.6px solid var(--border); border-radius: 16px 14px 17px 15px; padding: 26px 28px; }
+article img {
+  max-width: 100%; height: auto; display: block; margin: 18px auto;
+  border: 2px solid var(--border); border-radius: 14px; background: #fff;
+  box-shadow: 2px 3px 0 rgba(66,53,47,.06);
+}
+article img[src*="/img/char/"] { width: 300px; }
 article h1 { font-size: 1.35rem; border-bottom: 2px dashed var(--border); padding-bottom: 12px; }
 .post-date { color: var(--muted); font-size: .82rem; }
 .disclosure { font-size: .78rem; color: var(--muted); border-top: 1px dashed var(--border); padding-top: 10px; margin-top: 2.6em; }
